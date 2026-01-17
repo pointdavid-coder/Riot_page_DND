@@ -1,0 +1,128 @@
+@media (max-width: 768px) {
+  .champion-title { font-size: 2.5rem; }
+  .champion-tagline { font-size: 1.25rem; }
+  .champion-lore { font-size: 1rem; }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.body {
+  background-color: rgb(22, 31, 50);
+}
+
+.paragraphe {
+  position: static;
+  width: 80%;
+  height: 80%;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 60px 20px;
+}
+
+.perso-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  z-index: 1;
+  background-color: rgb(22, 31, 50);
+}
+
+.backdrop-gradient {
+  height: 84.5%;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(270deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.6) 56.63%);
+}
+
+.perso-info {
+  position: relative;
+  display: flex;
+  z-index: 2;
+  max-width: 900px;
+  margin-top: auto;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.perso-titre {
+  font-family: "Cinzel", serif;
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+  color: rgb(200, 170, 110);
+}
+
+.perso-nom {
+  font-family: "Cinzel", serif;
+  font-size: 5.5rem;
+  font-style: italic;
+  margin: 10px 0 20px;
+  color: white;
+}
+
+.perso-lore {
+  font-family: "Playfair Display", sherif;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: #eee;
+  margin-bottom: 40px;
+}
+
+.character-meta-container {
+  display: flex;
+  gap: 16px;
+  z-index: 2;
+  margin-left: 15px;
+}
+
+.character-meta-box-wrapper {
+  border: 1px solid rgb(200, 170, 110);
+  padding: 8px;
+  min-width: 130px;
+  min-height: 130px;
+  z-index: 2;
+  background-color: rgba(8, 15, 30)
+
+}
+
+.character-meta-box {
+  position: relative;
+  padding: 8px;
+  height: 100%;  
+  align-items: center;
+  -moz-box-pack: center;
+  justify-content: center;
+  gap: 8px;
+  flex-grow: 1;
+  z-index: 2;
+}
+
+.meta-description {
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+.meta-title {
+  color: white;
+}
+
+.meta-details {
+  color: rgb(200, 170, 110);
+}
